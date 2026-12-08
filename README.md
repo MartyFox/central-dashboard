@@ -307,8 +307,7 @@ make Pages private. Client-side filtering, hidden links and JavaScript login scr
 do not protect a published static JSON file.
 
 Where private Pages is unavailable under an existing entitlement, use an existing
-authenticated internal host or do not publish. Do not buy an upgrade or make security
-results public merely to keep the PoC running.
+authenticated internal host or do not publish.
 
 ## References and pricing checks
 
